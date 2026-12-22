@@ -1,0 +1,59 @@
+python libraries  :
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+joblib
+streamlit
+
+Model training status
+Completed
+
+R² Score
+0.6772
+
+Training records
+42,838
+
+Testing records
+10,710
+
+Saved model
+
+crop_yield_model.pkl
+
+Crop Yield Prediction – Deployment process
+1. Prepare your project folder
+   
+   Keep these files inside your kv folder:
+   kv/
+   ├── crop_yield.py
+   ├── crop_yield_dataset.csv
+   ├── crop_yield_model.pkl
+   ├── app.py
+   └── requirements.txt
+2. Create a Streamlit application
+   
+   This creates a web interface where users can enter crop-related information and get predictions.
+3. Test the application locally
+   
+   Run the application in VS Code and check whether predictions work.
+4. Upload your project to GitHub
+   
+   Create a repository and upload the required project files.
+5. Deploy using Streamlit Cloud
+   
+   Connect GitHub, select your repository and deploy your application.
+6. Get your deployment URL
+   
+   Your Crop Yield Prediction application will be accessible through a public web link.
+
+
+   Your prediction application should contain India-related crop inputs, such as:
+- Average temperature
+- Rainfall
+- Pesticide usage
+- Crop information
+- Other numerical features used by your model
