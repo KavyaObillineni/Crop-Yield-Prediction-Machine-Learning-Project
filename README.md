@@ -121,7 +121,6 @@ The application will open in your browser.
 
 Add  deployed Streamlit application URL here: [http://localhost:8501/](url)
 
-STREAMLIT_APP_URL : [http://localhost:8501/](url)
 
 ## 👩‍💻 Author
 
