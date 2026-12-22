@@ -247,18 +247,6 @@ plt.title('avg_temp vs Crop Value')
 plt.legend()
 plt.show()
 
-#or 
-plt.figure(figsize=(8, 5))
-plt.scatter(x_test['avg_temp'], y_test, color='red', alpha=0.3, label='Actual Data')
-plt.plot(color='blue', linewidth=3, label='Best Fit Line (Trend)')
-plt.scatter(x_test['avg_temp'], y_pred, color='green', alpha=0.1, label='Predicted Points')
-plt.xlabel('avg_temp')
-plt.ylabel('value')
-plt.title('Best Fit Trend Line for avg_temp vs Crop Value')
-plt.legend()
-plt.grid(True, linestyle='--', alpha=0.5)
-plt.show()
-
 # Save model
 import joblib
 joblib.dump(model, "crop_yield_model.pkl")
