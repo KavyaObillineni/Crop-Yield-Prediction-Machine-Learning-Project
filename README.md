@@ -119,7 +119,7 @@ The application will open in your browser.
 
 ## 🌐 Live Application
 
-Add  deployed Streamlit application URL here: [http://localhost:8501/](url)
+deployed Streamlit application URL here: [http://localhost:8501/](url)
 
 
 ## 👩‍💻 Author
